@@ -1,0 +1,10 @@
+# Local environment files can contain credentials or tokens.
+.env
+.env.*
+!.env.example
+*.postman_environment.json
+
+# Dependencies and local Newman output.
+node_modules/
+newman/
+*.log
